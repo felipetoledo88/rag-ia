@@ -58,10 +58,8 @@ rag-ia/
 
 ## ⚙️ Instalação
 
-### 1️⃣ Criar ambiente virtual
-
-
-python -m venv .venv
+Criar ambiente virtual:
+`python -m venv .venv`
 
 Ativar:
 
