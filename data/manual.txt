@@ -1,0 +1,92 @@
+MANUAL INTERNO – SISTEMA DE GESTÃO DE DESPESAS TÉCNICAS
+
+Versão: 1.0
+Atualizado em: Janeiro de 2026
+
+1. OBJETIVO
+
+Este sistema tem como objetivo automatizar o lançamento, classificação,
+validação e envio de despesas técnicas realizadas por profissionais de campo.
+
+O sistema permite:
+- Recebimento de notas via WhatsApp
+- Consulta automática à SEFAZ
+- Classificação automática por Inteligência Artificial
+- Rateio por setor ou centro de custo
+- Geração de relatório em PDF com assinatura digital
+- Envio automático para o setor financeiro
+
+2. FLUXO OPERACIONAL
+
+2.1 Envio da Nota
+O técnico de campo deve enviar a nota fiscal via WhatsApp corporativo.
+O sistema identifica o técnico pelo número de telefone cadastrado.
+
+2.2 Extração da Chave
+O sistema extrai automaticamente a chave da nota fiscal e consulta os dados
+na base da SEFAZ para validação.
+
+2.3 Classificação por IA
+A Inteligência Artificial analisa a descrição da nota e classifica
+automaticamente a despesa em uma das seguintes categorias:
+- Hospedagem
+- Alimentação
+- Combustível
+- Pedágio
+- Manutenção
+- Outros
+
+2.4 Rateio
+O técnico pode dividir a despesa por setor, projeto ou centro de custo.
+O rateio pode ser percentual ou por valor fixo.
+
+2.5 Estados da Despesa
+Cada despesa pode estar em um dos seguintes estados:
+- Sem Nota
+- Pendente
+- Conferido
+- Finalizado
+
+3. REGRAS IMPORTANTES
+
+- Não é permitido lançar despesas retroativas superiores a 30 dias.
+- Despesas acima de R$ 2.000,00 exigem justificativa obrigatória.
+- Despesas acima de R$ 5.000,00 exigem aprovação do gestor.
+- Notas duplicadas são automaticamente bloqueadas pelo sistema.
+- Caso a SEFAZ retorne inconsistência, a despesa fica em estado "Pendente".
+
+4. SEGURANÇA
+
+- Todos os dados são criptografados.
+- O acesso é controlado por perfil (Técnico, Gestor, Financeiro, Administrador).
+- O sistema registra logs de auditoria.
+- O tempo de sessão expira após 30 minutos de inatividade.
+
+5. ENVIO AO FINANCEIRO
+
+Após aprovação e conferência, o sistema gera automaticamente:
+- Relatório consolidado em PDF
+- Assinatura digital
+- Envio para o setor financeiro
+
+O financeiro recebe:
+- Dados da nota
+- Classificação
+- Rateio aplicado
+- Centro de custo
+- Histórico de auditoria
+
+6. LIMITAÇÕES
+
+- O sistema depende da disponibilidade da API da SEFAZ.
+- A classificação por IA pode exigir revisão humana em casos ambíguos.
+- O envio via WhatsApp requer conexão ativa com o provedor oficial.
+
+7. SUPORTE
+
+Em caso de erro técnico, o usuário deve:
+1. Verificar conexão com a internet.
+2. Conferir se o número está cadastrado corretamente.
+3. Entrar em contato com o administrador do sistema.
+
+Fim do documento.
